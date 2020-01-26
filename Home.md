@@ -1,4 +1,4 @@
-Welcome to the CDiscTrackInfo wiki!
+Example of the result;
 
     C:\bin>CDiscTrackInfo.exe
     track 1  345 sec   pre-emphasis: yes
